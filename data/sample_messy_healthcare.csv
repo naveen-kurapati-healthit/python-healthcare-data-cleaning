@@ -1,0 +1,10 @@
+Appointment ID,Patient ID,Department,Provider,Appointment Date,Status
+1001,P001, Cardiology ,Dr. Smith,01/05/2026,completed
+1002,P002,Cardiology,Dr. Smith,2026-01-06,No Show
+1003,P003, Radiology ,Dr. Lee,01/07/2026,Done
+1004,P004,Radiology,Dr. Lee,2026-01-08,cancelled
+1005,P005,Primary Care,Dr. Patel,01/09/2026,COMPLETE
+1005,P005,Primary Care,Dr. Patel,01/09/2026,COMPLETE
+1006,P006,Primary Care,Dr. Patel,,completed
+1007,P007,Cardiology,Dr. Smith,01/10/2026,noshow
+1008,P008,Radiology,Dr. Lee,01/11/2026,Completed
